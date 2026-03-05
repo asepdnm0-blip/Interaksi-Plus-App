@@ -11,7 +11,8 @@ const Belajar = () => {
       icon: Type,
       gradient: "from-blue-dark to-primary-blue",
       // pattern: <span className="text-9xl font-bold">ABC</span>,
-      bgImage: "/CARD  MENU BELAJAR/Abjas & Angka.png"
+      bgImage: "/CARD  MENU BELAJAR/Abjas & Angka.png",
+      link: "/belajar/abjad-angka"
     },
     {
       id: 2,
@@ -19,7 +20,7 @@ const Belajar = () => {
       icon: Apple,
       gradient: "from-pink-800 to-pink-primary",
       // pattern: <Apple size={150} />,
-      bgImage: "/CARD  MENU BELAJAR/Buah Buahan.png"
+      bgImage: "/dist/assets/Public/images/cards/Buah Buahan.png"
     },
     {
       id: 3,

@@ -1,10 +1,14 @@
 import { motion } from 'framer-motion';
+import { useNavigate } from 'react-router-dom';
 
-const CategoryCard = ({ title, icon: Icon, gradient, pattern, bgImage }) => {
+const CategoryCard = ({ title, icon: Icon, gradient, pattern, bgImage, link }) => {
+  const navigate = useNavigate();
+
   return (
     <motion.div
       whileHover={{ scale: 1.05 }}
-      className={`relative overflow-hidden rounded-[2rem] p-8 h-64 flex flex-col justify-between text-white shadow-xl bg-gradient-to-br ${gradient} group`}
+      onClick={() => link && navigate(link)}
+      className={`relative overflow-hidden rounded-[2rem] p-8 h-64 flex flex-col justify-between text-white shadow-xl bg-gradient-to-br ${gradient} group ${link ? 'cursor-pointer' : ''}`}
     >
       {/* Background Image Asset - Full Cover Revision */}
       {bgImage && (
