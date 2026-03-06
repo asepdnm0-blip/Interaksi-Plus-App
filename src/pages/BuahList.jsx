@@ -13,7 +13,7 @@ const BuahList = () => {
 
   return (
     <div className="min-h-screen bg-white flex flex-col pt-24 overflow-x-hidden">
-      {/* SimpleNavbar transparan di atas banner (z-50) */}
+      {/* SimpleNavbar transparan di atas banner */}
       <SimpleNavbar onBack={selectedFruit ? () => setSelectedFruit(null) : undefined} backTo="/belajar" />
 
       <main className="flex-grow flex flex-col items-center">
@@ -27,10 +27,10 @@ const BuahList = () => {
               exit={{ opacity: 0 }}
               className="w-full flex flex-col items-center"
             >
-              {/* HEADER BANNER BIRU MUDA (z-20 & overflow-visible agar tumpukan buah tidak terpotong) */}
-              <div className="w-full bg-[#A3D8E5] relative z-20 overflow-visible h-[450px] md:h-[500px] flex items-center justify-center">
+              {/* HEADER BANNER BIRU MUDA */}
+              <div className="w-full bg-[#A3D8E5] relative overflow-visible h-[450px] md:h-[500px] flex items-center justify-center">
                 
-                {/* BACKGROUND PATTERN: Teks Berulang (Tetap dibatasi overflow jika perlu, tapi di sini kita ikuti instruksi) */}
+                {/* BACKGROUND PATTERN: Teks Berulang Solid & Outline */}
                 <div className="absolute inset-0 flex flex-col justify-center items-center pointer-events-none select-none opacity-20 rotate-[-3deg] scale-110 overflow-hidden">
                   {Array.from({ length: 14 }).map((_, i) => (
                     <div key={i} className={`flex whitespace-nowrap gap-16 py-4 ${i % 2 === 0 ? 'translate-x-20' : '-translate-x-20'}`}>
@@ -49,12 +49,12 @@ const BuahList = () => {
                   ))}
                 </div>
 
-                {/* POSISI ASSET UTAMA: Layering z-20 & Negative Margin */}
+                {/* POSISI ASSET UTAMA: Layering z-30 & Negative Margin Lebih Besar */}
                 <motion.div
                   initial={{ scale: 0.9, opacity: 0, y: 50 }}
                   animate={{ scale: 1, opacity: 1, y: 0 }}
                   transition={{ duration: 0.8, ease: "easeOut" }}
-                  className="relative z-20 w-full max-w-6xl flex justify-center items-end px-12 h-full"
+                  className="relative z-30 w-full max-w-6xl flex justify-center items-end px-12 h-full"
                 >
                   {/* Dekorasi Sparkles */}
                   <motion.div
@@ -72,19 +72,19 @@ const BuahList = () => {
                     <Sparkles size={40} fill="white" />
                   </motion.div>
 
-                  {/* Container Gambar dengan z-20 & Negative Margin Besar */}
-                  <div className="relative z-20 mb-[-80px] md:mb-[-120px] w-full flex justify-center">
+                  {/* Container Gambar dengan z-30 & Negative Margin yang disesuaikan agar sedikit lebih naik */}
+                  <div className="relative z-30 mb-[-60px] md:mb-[-100px] w-full flex justify-center">
                     <img 
-                      src="/dist/assets/Public/images/BUAH_BUAH_AN/MIX_FRUIT.png" 
+                      src="/images/BUAH_BUAH_AN/MIX_FRUIT.png" 
                       alt="Kumpulan Buah-Buahan" 
-                      className="w-full h-auto object-contain max-h-[400px] md:max-h-[550px] mix-blend-multiply drop-shadow-[0_35px_60px_rgba(0,0,0,0.3)]"
+                      className="w-full h-auto object-contain max-h-[450px] md:max-h-[600px] mix-blend-multiply drop-shadow-[0_35px_70px_rgba(0,0,0,0.3)]"
                     />
                   </div>
                 </motion.div>
               </div>
 
-              {/* SECTION GRID: Putih dengan z-10 & Padding Top Lebih Besar agar tidak tertutup */}
-              <div className="relative z-10 w-full bg-white rounded-t-[50px] pt-32 md:pt-48 pb-24 shadow-t-xl">
+              {/* SECTION GRID: Putih dengan z-20 & pt-24 (Berada di bawah z-30 buah) */}
+              <div className="relative z-20 w-full bg-white rounded-t-[50px] pt-24 md:pt-36 pb-24 shadow-t-xl border-t border-gray-100">
                 <div className="container mx-auto px-6 md:px-12">
                   <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-8 md:gap-12">
                     {fruits.map((fruit, idx) => (
@@ -99,7 +99,7 @@ const BuahList = () => {
                       >
                         <div className="w-full h-full flex items-center justify-center">
                           <img 
-                            src={`/dist/assets/Public/images/BUAH_BUAH_AN/BUAH/${fruit}.png`} 
+                            src={`/images/BUAH_BUAH_AN/BUAH/${fruit}.png`} 
                             alt={fruit} 
                             className="w-full h-full object-contain mix-blend-multiply group-hover:scale-110 group-hover:rotate-3 transition-transform duration-700"
                           />
@@ -128,7 +128,7 @@ const BuahList = () => {
                 
                 <div className="w-full h-80 md:h-[450px] flex items-center justify-center">
                   <img 
-                    src={`/dist/assets/Public/images/BUAH_BUAH_AN/BUAH/${selectedFruit}.png`} 
+                    src={`/images/BUAH_BUAH_AN/BUAH/${selectedFruit}.png`} 
                     alt={selectedFruit} 
                     className="w-full h-full object-contain mix-blend-multiply"
                   />
@@ -153,7 +153,7 @@ const BuahList = () => {
                       <div className="absolute top-5 left-8 text-4xl font-black text-sky-400">{char}</div>
                       <div className="flex-grow w-full flex items-center justify-center mt-10">
                         <img 
-                          src={`/dist/assets/Public/images/ABJAD & ANGKA/ASSETS_ABJAD/TANGAN_ABJAD/Tangan_${char}.png`} 
+                          src={`/images/ABJAD & ANGKA/ASSETS_ABJAD/TANGAN_ABJAD/Tangan_${char}.png`} 
                           alt={char} 
                           className="w-full h-full object-contain mix-blend-multiply drop-shadow-md group-hover:scale-110 transition-transform duration-500"
                         />

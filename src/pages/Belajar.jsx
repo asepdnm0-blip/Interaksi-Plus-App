@@ -20,7 +20,7 @@ const Belajar = () => {
       icon: Apple,
       gradient: "from-pink-800 to-pink-primary",
       // pattern: <Apple size={150} />,
-      bgImage: "/dist/assets/Public/images/cards/Buah Buahan.png",
+      bgImage: "/images/cards/Buah Buahan.png",
       link: "/belajar/buah"
     },
     {

@@ -50,7 +50,7 @@ const AngkaDetail = () => {
                 className="bg-slate-50 p-10 rounded-[2.5rem] aspect-square w-full max-w-[320px] flex items-center justify-center shadow-inner overflow-hidden"
               >
                 <img 
-                  src={`/dist/assets/Public/images/ABJAD & ANGKA/ASSETS_ANGKA/ANGKA/ANGKA_${id}.png`} 
+                  src={`/images/ABJAD & ANGKA/ASSETS_ANGKA/ANGKA/ANGKA_${id}.png`} 
                   alt={`Angka ${id}`} 
                   className="w-full h-full object-contain mix-blend-multiply transition-transform duration-500 hover:scale-105"
                 />
@@ -71,7 +71,7 @@ const AngkaDetail = () => {
                 className="bg-slate-50 p-10 rounded-[2.5rem] aspect-square w-full max-w-[320px] flex items-center justify-center shadow-inner overflow-hidden"
               >
                 <img 
-                  src={`/dist/assets/Public/images/ABJAD & ANGKA/ASSETS_ANGKA/ISYARAT_ANGKA/${getHandSignalImage(id)}`} 
+                  src={`/images/ABJAD & ANGKA/ASSETS_ANGKA/ISYARAT_ANGKA/${getHandSignalImage(id)}`} 
                   alt={`Isyarat Tangan Angka ${id}`} 
                   className="w-full h-full object-contain mix-blend-multiply transition-transform duration-500 hover:scale-105"
                 />

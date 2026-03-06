@@ -5,7 +5,7 @@ import SimpleNavbar from '../components/Layout/SimpleNavbar';
 
 const AbjadList = () => {
   const alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
-  const assetPath = "/dist/assets/Public/images/ABJAD & ANGKA/ASSETS_ABJAD/HURUF_ABJAD/";
+  const assetPath = "/images/ABJAD & ANGKA/ASSETS_ABJAD/HURUF_ABJAD/";
 
   const container = {
     hidden: { opacity: 0 },

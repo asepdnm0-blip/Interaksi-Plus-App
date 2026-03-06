@@ -1,13 +1,10 @@
 import { motion } from 'framer-motion';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, Link } from 'react-router-dom';
 
 const CategoryCard = ({ title, icon: Icon, gradient, pattern, bgImage, link }) => {
-  const navigate = useNavigate();
-
-  return (
+  const CardContent = (
     <motion.div
-      whileHover={{ scale: 1.05 }}
-      onClick={() => link && navigate(link)}
+      whileHover={link ? { scale: 1.05 } : {}}
       className={`relative overflow-hidden rounded-[2rem] p-8 h-64 flex flex-col justify-between text-white shadow-xl bg-gradient-to-br ${gradient} group ${link ? 'cursor-pointer' : ''}`}
     >
       {/* Background Image Asset - Full Cover Revision */}
@@ -40,6 +37,12 @@ const CategoryCard = ({ title, icon: Icon, gradient, pattern, bgImage, link }) =
       </div>
     </motion.div>
   );
+
+  if (link) {
+    return <Link to={link}>{CardContent}</Link>;
+  }
+
+  return CardContent;
 };
 
 export default CategoryCard;

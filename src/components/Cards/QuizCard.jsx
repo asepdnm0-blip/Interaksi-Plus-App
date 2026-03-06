@@ -15,7 +15,7 @@ const QuizCard = ({ title, isComingSoon, icon: Icon = HelpCircle }) => {
       {isComingSoon && (
         <div className="absolute inset-0 z-0">
           <img 
-            src="/dist/assets/public/coming soon/Rectangle 49.png" 
+            src="/coming soon/Rectangle 49.png" 
             alt="Locked" 
             className="w-full h-full object-cover opacity-60 mix-blend-overlay"
           />

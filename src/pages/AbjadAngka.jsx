@@ -32,7 +32,7 @@ const AbjadAngka = () => {
             >
               {/* Image Full Cover: Hapus padding, gunakan object-cover absolute inset-0 */}
               <img 
-                src="/dist/assets/Public/images/ABJAD & ANGKA/ABJAD.png" 
+                src="/images/ABJAD & ANGKA/ABJAD.png" 
                 alt="ABC (Abjad)" 
                 className="w-full h-full object-cover absolute inset-0 z-0 group-hover:scale-110 transition-transform duration-700"
               />
@@ -54,7 +54,7 @@ const AbjadAngka = () => {
             >
               {/* Image Full Cover: Hapus padding, gunakan object-cover absolute inset-0 */}
               <img 
-                src="/dist/assets/Public/images/ABJAD & ANGKA/ANGKA.png" 
+                src="/images/ABJAD & ANGKA/ANGKA.png" 
                 alt="123 (Angka)" 
                 className="w-full h-full object-cover absolute inset-0 z-0 group-hover:scale-110 transition-transform duration-700"
               />

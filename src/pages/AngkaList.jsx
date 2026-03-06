@@ -58,7 +58,7 @@ const AngkaList = () => {
                 className="bg-white rounded-3xl p-6 shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-100 flex flex-col items-center justify-center aspect-square group"
               >
                 <img 
-                  src={`/dist/assets/Public/images/ABJAD & ANGKA/ASSETS_ANGKA/ANGKA/ANGKA_${num}.png`} 
+                  src={`/images/ABJAD & ANGKA/ASSETS_ANGKA/ANGKA/ANGKA_${num}.png`} 
                   alt={`Angka ${num}`}
                   className="w-full h-full object-contain group-hover:rotate-3 transition-transform duration-300"
                 />

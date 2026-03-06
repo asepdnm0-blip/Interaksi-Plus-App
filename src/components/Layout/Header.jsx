@@ -20,7 +20,7 @@ const Header = () => {
     <header className="bg-white shadow-sm sticky top-0 z-50">
       <div className="container mx-auto px-4 py-4 flex justify-between items-center">
         <Link to="/" className="flex items-center gap-2">
-          <img src="/dist/assets/public/logo/LOGO.png" alt="InterPlus" className="h-12 md:h-16 w-auto" />
+          <img src="/logo/LOGO.png" alt="InterPlus" className="h-12 md:h-16 w-auto" />
         </Link>
 
         {/* Desktop Nav */}

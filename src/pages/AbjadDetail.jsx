@@ -7,8 +7,8 @@ const AbjadDetail = () => {
   const { id } = useParams();
   const letter = id.toUpperCase();
   
-  const letterPath = "/dist/assets/Public/images/ABJAD & ANGKA/ASSETS_ABJAD/HURUF_ABJAD/";
-  const tanganPath = "/dist/assets/Public/images/ABJAD & ANGKA/ASSETS_ABJAD/TANGAN_ABJAD/";
+  const letterPath = "/images/ABJAD & ANGKA/ASSETS_ABJAD/HURUF_ABJAD/";
+  const tanganPath = "/images/ABJAD & ANGKA/ASSETS_ABJAD/TANGAN_ABJAD/";
 
   return (
     <div className="min-h-screen bg-[#F8FAFC] flex flex-col pt-24">

@@ -13,7 +13,7 @@ const HeroSection = () => {
   ];
 
   const bgStyle = {
-    backgroundImage: "url('/dist/assets/Public/images/BACKGROUND/bg-utama.png')",
+    backgroundImage: "url('/images/BACKGROUND/bg-utama.png')",
     backgroundSize: 'cover',
     backgroundPosition: 'center bottom',
     backgroundRepeat: 'no-repeat',
@@ -85,7 +85,7 @@ const HeroSection = () => {
               transition={{ duration: 1, delay: 0.2, ease: "easeOut" }}
             >
               <img
-                src="/dist/assets/Public/ORANG/orang 2.png"
+                src="/ORANG/orang 2.png"
                 alt="Karakter InterPlus"
                 className="w-auto h-[550px] md:h-[750px] lg:h-[850px] object-contain object-bottom drop-shadow-[0_20px_50px_rgba(0,0,0,0.3)] translate-y-4 pointer-events-auto"
               />
